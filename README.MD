@@ -5,10 +5,6 @@
 </p>
 
 <p align="center">
-  <img src="./assets/demo.gif" alt="Demonstração da API em funcionamento" width="900">
-</p>
-
-<p align="center">
 
 ![Node.js](https://img.shields.io/badge/Node.js-20.x-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
